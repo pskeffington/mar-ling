@@ -1,0 +1,15 @@
+{
+  "milestone": "M04_model_fits",
+  "completed_at": "2026-12-25T07:09:53",
+  "models": [
+    "observation_imputed",
+    "observation_interval",
+    "ordinal_imputed",
+    "ordinal_interval",
+    "hierarchical_imputed",
+    "hierarchical_interval",
+    "logistic"
+  ],
+  "models_with_divergences": [],
+  "worst_rhat": 1.0257259541462265
+}

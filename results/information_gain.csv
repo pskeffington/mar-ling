@@ -1,0 +1,8 @@
+model,relative_information_bits
+observation_imputed,0.20012
+observation_interval,0.40058
+ordinal_imputed,0.28774
+ordinal_interval,0.70739
+hierarchical_imputed,0.20090
+hierarchical_interval,0.52875
+logistic,0.35117

@@ -1,0 +1,5 @@
+statistic,observed,replicated_mean,replicated_q025,replicated_q975,predictive_p
+documented,16.0000,15.6518,9.0000,22.0000,0.4658
+documented_prominent,9.0000,9.7212,4.0000,15.0000,0.6002
+documented_authors,7.0000,8.0098,3.0000,13.0000,0.6455
+documented_functional,10.8172,10.2738,4.0000,17.0000,0.4367

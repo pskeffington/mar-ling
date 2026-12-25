@@ -1,0 +1,169 @@
+{
+  "subject": "Marcion",
+  "region": "Pontus",
+  "predictors": {
+    "origin_sinope": {
+      "distribution": "beta",
+      "a": 4,
+      "b": 2,
+      "kind": "assumption",
+      "sources": [
+        "W13"
+      ]
+    },
+    "colonial_exposure_given_sinope": {
+      "distribution": "beta",
+      "a": 8,
+      "b": 2,
+      "kind": "assumption",
+      "sources": [
+        "W14",
+        "W15"
+      ]
+    },
+    "colonial_exposure_given_other": {
+      "distribution": "beta",
+      "a": 1,
+      "b": 6,
+      "kind": "assumption",
+      "sources": [
+        "W14"
+      ]
+    },
+    "trade_shipping": {
+      "distribution": "beta",
+      "a": 19,
+      "b": 1,
+      "kind": "assumption",
+      "sources": [
+        "W07",
+        "W09",
+        "W10"
+      ]
+    },
+    "author_teacher": {
+      "distribution": "fixed",
+      "value": 1,
+      "kind": "observed",
+      "sources": [
+        "W04",
+        "W11",
+        "W12"
+      ]
+    },
+    "wealth": {
+      "distribution": "beta",
+      "a": 6,
+      "b": 3,
+      "kind": "assumption",
+      "sources": [
+        "W09"
+      ]
+    },
+    "rome_residence": {
+      "distribution": "beta",
+      "a": 38,
+      "b": 2,
+      "kind": "assumption",
+      "sources": [
+        "W03",
+        "W06",
+        "W09"
+      ]
+    },
+    "roman_service_post": {
+      "distribution": "fixed",
+      "value": 0,
+      "kind": "observed absence",
+      "sources": [
+        "W09"
+      ]
+    },
+    "prominence": {
+      "distribution": "fixed",
+      "value": 1,
+      "kind": "observed",
+      "sources": [
+        "W01"
+      ]
+    },
+    "documented": {
+      "distribution": "fixed",
+      "value": 0,
+      "kind": "observed absence",
+      "sources": [
+        "W01"
+      ]
+    },
+    "years_in_rome": {
+      "distribution": "triangular",
+      "low": 5,
+      "mode": 12,
+      "high": 25,
+      "kind": "assumption",
+      "sources": [
+        "W01",
+        "W06"
+      ]
+    }
+  },
+  "witness_exclusion": {
+    "none": {},
+    "without_Justin": {},
+    "without_Irenaeus": {
+      "rome_residence": {
+        "distribution": "beta",
+        "a": 18,
+        "b": 2
+      }
+    },
+    "without_Rhodon": {
+      "trade_shipping": {
+        "distribution": "beta",
+        "a": 8,
+        "b": 2
+      }
+    },
+    "without_Tertullian": {
+      "trade_shipping": {
+        "distribution": "beta",
+        "a": 7,
+        "b": 3
+      },
+      "rome_residence": {
+        "distribution": "beta",
+        "a": 18,
+        "b": 2
+      },
+      "wealth": {
+        "distribution": "beta",
+        "a": 1,
+        "b": 1
+      }
+    },
+    "without_Rhodon_and_Tertullian": {
+      "trade_shipping": {
+        "distribution": "beta",
+        "a": 1,
+        "b": 4
+      },
+      "rome_residence": {
+        "distribution": "beta",
+        "a": 18,
+        "b": 2
+      },
+      "wealth": {
+        "distribution": "beta",
+        "a": 1,
+        "b": 1
+      }
+    },
+    "without_Epiphanius": {
+      "origin_sinope": {
+        "distribution": "beta",
+        "a": 1,
+        "b": 5
+      }
+    }
+  }
+}

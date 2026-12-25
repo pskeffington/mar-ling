@@ -1,0 +1,3 @@
+level_prior,p_L0_importance,p_L2plus_importance,standard_error_L2plus,smallest_effective_size,prior_draws,p_L0_nuts,p_L2plus_nuts,nuts_error_L2plus
+neutral,0.11504,0.71769,0.03437,80.13416,3200000,0.10991,0.73373,0.00367
+sceptical,0.14593,0.72442,0.02172,26.50271,3200000,0.15220,0.71033,0.00772

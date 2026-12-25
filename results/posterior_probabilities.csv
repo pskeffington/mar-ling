@@ -1,0 +1,68 @@
+model,description,estimand,level,prior,posterior
+observation_imputed,"E observation, fixed-weight ranges (primary)",P(L=0),L0 none,0.29919,0.11021
+observation_imputed,"E observation, fixed-weight ranges (primary)",P(L=1),L1 elementary,0.19284,0.15586
+observation_imputed,"E observation, fixed-weight ranges (primary)",P(L=2),L2 commercial,0.12637,0.12813
+observation_imputed,"E observation, fixed-weight ranges (primary)",P(L=3),L3 literary reading,0.15176,0.24861
+observation_imputed,"E observation, fixed-weight ranges (primary)",P(L=4),L4 composition,0.22983,0.35718
+observation_imputed,"E observation, fixed-weight ranges (primary)",no_functional_latin_L0,,0.29919,0.11021
+observation_imputed,"E observation, fixed-weight ranges (primary)",below_functional_L0_L1,,0.49203,0.26608
+observation_imputed,"E observation, fixed-weight ranges (primary)",elementary_or_better_L1plus,,0.70081,0.88979
+observation_imputed,"E observation, fixed-weight ranges (primary)",commercial_or_better_L2plus,,0.50797,0.73392
+observation_imputed,"E observation, fixed-weight ranges (primary)",literary_or_better_L3plus,,0.38159,0.60579
+observation_imputed,"E observation, fixed-weight ranges (primary)",independent_composition_L4,,0.22983,0.35718
+observation_interval,"E observation, interval likelihood",P(L=0),L0 none,0.29732,0.09073
+observation_interval,"E observation, interval likelihood",P(L=1),L1 elementary,0.19372,0.14813
+observation_interval,"E observation, interval likelihood",P(L=2),L2 commercial,0.12778,0.08754
+observation_interval,"E observation, interval likelihood",P(L=3),L3 literary reading,0.15112,0.42446
+observation_interval,"E observation, interval likelihood",P(L=4),L4 composition,0.23007,0.24913
+observation_interval,"E observation, interval likelihood",no_functional_latin_L0,,0.29732,0.09073
+observation_interval,"E observation, interval likelihood",below_functional_L0_L1,,0.49103,0.23886
+observation_interval,"E observation, interval likelihood",elementary_or_better_L1plus,,0.70268,0.90927
+observation_interval,"E observation, interval likelihood",commercial_or_better_L2plus,,0.50897,0.76114
+observation_interval,"E observation, interval likelihood",literary_or_better_L3plus,,0.38118,0.67360
+observation_interval,"E observation, interval likelihood",independent_composition_L4,,0.23007,0.24913
+ordinal_imputed,"C ordinal, fixed-weight ranges",P(L=0),L0 none,0.30688,0.07462
+ordinal_imputed,"C ordinal, fixed-weight ranges",P(L=1),L1 elementary,0.18982,0.16480
+ordinal_imputed,"C ordinal, fixed-weight ranges",P(L=2),L2 commercial,0.12319,0.17144
+ordinal_imputed,"C ordinal, fixed-weight ranges",P(L=3),L3 literary reading,0.14645,0.28901
+ordinal_imputed,"C ordinal, fixed-weight ranges",P(L=4),L4 composition,0.23366,0.30012
+ordinal_imputed,"C ordinal, fixed-weight ranges",no_functional_latin_L0,,0.30688,0.07462
+ordinal_imputed,"C ordinal, fixed-weight ranges",below_functional_L0_L1,,0.49670,0.23942
+ordinal_imputed,"C ordinal, fixed-weight ranges",elementary_or_better_L1plus,,0.69312,0.92538
+ordinal_imputed,"C ordinal, fixed-weight ranges",commercial_or_better_L2plus,,0.50330,0.76058
+ordinal_imputed,"C ordinal, fixed-weight ranges",literary_or_better_L3plus,,0.38011,0.58914
+ordinal_imputed,"C ordinal, fixed-weight ranges",independent_composition_L4,,0.23366,0.30012
+ordinal_interval,"C ordinal, interval likelihood",P(L=0),L0 none,0.31052,0.04339
+ordinal_interval,"C ordinal, interval likelihood",P(L=1),L1 elementary,0.18954,0.11412
+ordinal_interval,"C ordinal, interval likelihood",P(L=2),L2 commercial,0.12185,0.10458
+ordinal_interval,"C ordinal, interval likelihood",P(L=3),L3 literary reading,0.14385,0.51786
+ordinal_interval,"C ordinal, interval likelihood",P(L=4),L4 composition,0.23423,0.22004
+ordinal_interval,"C ordinal, interval likelihood",no_functional_latin_L0,,0.31052,0.04339
+ordinal_interval,"C ordinal, interval likelihood",below_functional_L0_L1,,0.50006,0.15751
+ordinal_interval,"C ordinal, interval likelihood",elementary_or_better_L1plus,,0.68948,0.95661
+ordinal_interval,"C ordinal, interval likelihood",commercial_or_better_L2plus,,0.49994,0.84249
+ordinal_interval,"C ordinal, interval likelihood",literary_or_better_L3plus,,0.37808,0.73790
+ordinal_interval,"C ordinal, interval likelihood",independent_composition_L4,,0.23423,0.22004
+hierarchical_imputed,"C hierarchical, fixed-weight ranges",P(L=0),L0 none,0.29116,0.09733
+hierarchical_imputed,"C hierarchical, fixed-weight ranges",P(L=1),L1 elementary,0.21084,0.19787
+hierarchical_imputed,"C hierarchical, fixed-weight ranges",P(L=2),L2 commercial,0.13595,0.18893
+hierarchical_imputed,"C hierarchical, fixed-weight ranges",P(L=3),L3 literary reading,0.15493,0.27984
+hierarchical_imputed,"C hierarchical, fixed-weight ranges",P(L=4),L4 composition,0.20713,0.23603
+hierarchical_imputed,"C hierarchical, fixed-weight ranges",no_functional_latin_L0,,0.29116,0.09733
+hierarchical_imputed,"C hierarchical, fixed-weight ranges",below_functional_L0_L1,,0.50200,0.29521
+hierarchical_imputed,"C hierarchical, fixed-weight ranges",elementary_or_better_L1plus,,0.70884,0.90267
+hierarchical_imputed,"C hierarchical, fixed-weight ranges",commercial_or_better_L2plus,,0.49800,0.70479
+hierarchical_imputed,"C hierarchical, fixed-weight ranges",literary_or_better_L3plus,,0.36205,0.51587
+hierarchical_imputed,"C hierarchical, fixed-weight ranges",independent_composition_L4,,0.20713,0.23603
+hierarchical_interval,"C hierarchical, interval likelihood",P(L=0),L0 none,0.29049,0.07087
+hierarchical_interval,"C hierarchical, interval likelihood",P(L=1),L1 elementary,0.20975,0.16584
+hierarchical_interval,"C hierarchical, interval likelihood",P(L=2),L2 commercial,0.13601,0.12353
+hierarchical_interval,"C hierarchical, interval likelihood",P(L=3),L3 literary reading,0.15507,0.49217
+hierarchical_interval,"C hierarchical, interval likelihood",P(L=4),L4 composition,0.20868,0.14760
+hierarchical_interval,"C hierarchical, interval likelihood",no_functional_latin_L0,,0.29049,0.07087
+hierarchical_interval,"C hierarchical, interval likelihood",below_functional_L0_L1,,0.50024,0.23670
+hierarchical_interval,"C hierarchical, interval likelihood",elementary_or_better_L1plus,,0.70951,0.92913
+hierarchical_interval,"C hierarchical, interval likelihood",commercial_or_better_L2plus,,0.49976,0.76330
+hierarchical_interval,"C hierarchical, interval likelihood",literary_or_better_L3plus,,0.36375,0.63977
+hierarchical_interval,"C hierarchical, interval likelihood",independent_composition_L4,,0.20868,0.14760
+logistic,B logistic on classified people,commercial_or_better_L2plus,,0.49952,0.83344

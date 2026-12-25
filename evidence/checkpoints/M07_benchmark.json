@@ -1,0 +1,9 @@
+{
+  "milestone": "M07_benchmark",
+  "completed_at": "2026-12-25T07:07:10",
+  "combined_ratios": {
+    "conservative": 1.584,
+    "central": 7.279999999999999,
+    "strong": 25.92
+  }
+}

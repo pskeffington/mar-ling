@@ -1,0 +1,10 @@
+{
+  "seconds": 1.9332468509674072,
+  "draws": 10000,
+  "records": 8,
+  "proficient_records": 6,
+  "divergences": 0,
+  "max_depth_hits": 0,
+  "mean_step_size": 0.6038901472376557,
+  "mean_tree_depth": 2.8921
+}

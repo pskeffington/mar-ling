@@ -1,0 +1,146 @@
+TESTIMONIA GRAECA
+
+[W01] Justin, 1 Apology 26.5
+Μαρκίωνα δέ τινα Ποντικόν, ὃς καὶ νῦν ἔτι ἐστὶ διδάσκων
+"A certain Marcion of Pontus, who is even now still teaching"
+status: verified in M01
+
+[W02] Justin, 1 Apology 58.1
+Μαρκίωνα δὲ τὸν ἀπὸ Πόντου
+"Marcion, the one from Pontus"
+status: verified in M01
+
+[W03] Irenaeus in Eusebius, HE 4.11.2
+Διαδεξάμενος δὲ αὐτὸν Μαρκίων ὁ Ποντικὸς ηὔξησε τὸ διδασκαλεῖον
+"Marcion the Pontic succeeded him and enlarged the school"
+status: verified in M01
+
+[W05] Irenaeus, Adversus haereses 3.3.4
+Μαρκίωνί ποτε εἰς ὄψιν αὐτῷ ἐλθόντι
+"to Marcion, who once came face to face with him"
+status: verified in M01
+
+[W07] Rhodon in Eusebius, HE 5.13.3
+ὁ ναύτης Μαρκίων
+"the sailor Marcion"
+status: verified in M01; manuscript support for the word is an open item (M02 U040)
+
+[W11] Marcion's own words in Tertullian, Adversus Marcionem 4.9.3
+συνταλαίπωρον ... συμμισούμενον
+"companion in misery ... companion in being hated"
+status: verified in M02
+
+[W13] Epiphanius, Panarion 42.1.3
+Οὗτος τὸ γένος Ποντικὸς ὑπῆρχεν, Ἑλενοπόντου δέ φημι, Σινώπης δὲ πόλεως, ὡς πολὺς περὶ αὐτοῦ ᾄδεται λόγος
+"He was Pontic by birth, from Helenopontus I mean, from the city of Sinope, as the common story about him goes"
+status: verified this session
+
+[W14] Strabo, Geography 12.3.11
+νυνὶ δὲ καὶ Ῥωμαίων ἀποικίαν δέδεκται, καὶ μέρος τῆς πόλεως καὶ τῆς χώρας ἐκείνων ἐστί
+"it has now also received a colony of Romans, and part of the city and of the territory is theirs"
+status: verified this session
+
+[W17] Arrian, Periplus Ponti Euxini 6.2
+ἥντινα δὲ ὑπὲρ αὐτῶν τὴν γνώμην ἔσχον, ἐν τοῖς Ῥωμαϊκοῖς γράμμασιν γέγραπται
+"the view I took of them is written in the Latin letter"
+status: verified this session
+
+[W17] Arrian, Periplus Ponti Euxini 21
+ἀνάκειται καὶ ἐπιγράμματα, τὰ μὲν Ῥωμαϊκῶς τὰ δὲ Ἑλληνικῶς πεποιημένα
+"epigrams are also dedicated there, some composed in Latin, others in Greek"
+status: verified this session
+
+[P02] Dionysius of Halicarnassus, Antiquitates Romanae 1.7.2
+ἐν Ῥώμῃ διατρίψας, διάλεκτόν τε τὴν Ῥωμαϊκὴν ἐκμαθὼν καὶ γραμμάτων τῶν ἐπιχωρίων λαβὼν ἐπιστήμην
+"having lived in Rome, learned the Roman language and gained knowledge of the local writings"
+status: verified this session
+
+[P04] Appian, Praefatio 15
+δίκαις ἐν Ῥώμῃ συναγορεύσας ἐπὶ τῶν βασιλέων, μέχρι με σφῶν ἐπιτροπεύειν ἠξίωσαν
+"having pleaded cases in Rome before the emperors, until they judged me fit to be their procurator"
+status: verified this session
+
+[P05] Plutarch, Demosthenes 2.2
+οὐ σχολῆς οὔσης γυμνάζεσθαι περὶ τὴν Ῥωμαϊκὴν διάλεκτον ... ὀψέ ποτε καὶ πόρρω τῆς ἡλικίας ἠρξάμεθα Ῥωμαϊκοῖς συντάγμασιν ἐντυγχάνειν
+"having no leisure to practise the Roman language ... late, and well on in age, we began to read Roman works"
+status: verified this session
+
+[P06] Lucian, Pro lapsu inter salutandum 13
+εἴ τι κἀγὼ τῆς Ῥωμαίων φωνῆς ἐπαΐω
+"if I too have some understanding of the Romans' language"
+status: quoted by a modern study read this session
+
+[P07] Eusebius, HE 4.8.7, on Justin
+ἐπιστολῆς δὲ ἀντίγραφον παρατέθειται, τὴν Ῥωμαϊκὴν φωνήν, ὡς εἶχεν, διαφυλάξας
+"he appended a copy of the letter, keeping the Latin as it stood"
+status: verified this session
+
+[P07] Justin in Eusebius, HE 2.13.3
+ἔχων ἐπιγραφὴν Ῥωμαϊκὴν ταύτην· SIMONI DEO SANCTO
+"bearing this Latin inscription: to Simon the holy god"
+status: verified this session; the stone reads SEMONI SANCO DEO FIDIO
+
+[P08] Irenaeus, Adversus haereses 1 praef. 3
+περὶ βάρβαρον διάλεκτον τὸ πλεῖστον ἀσχολουμένων
+"being occupied for the most part with a barbarous tongue"
+status: verified this session
+
+[P10] Cassius Dio 60.17.4
+ἐπειδὴ μὴ συνῆκε τὸ λεχθέν, τὴν πολιτείαν ἀφείλετο
+"since he did not understand what was said, he took away his citizenship"
+status: verified this session
+
+[P12] TPSulp 78
+... μιήτης ἔγραψα ἀπέχιν μαι
+"... of Keramos wrote that I have received"
+status: verified this session; the opening of the line is cut off in the extract
+
+[P15] IG XIV 2532
+ἐνθάδε κεῖται Θαῖμος ὁ καὶ Ἰουλιανὸς Σαάδου
+"here lies Thaimos, also called Iulianos, son of Saados"
+status: verified this session
+
+[P19] Alt.v.Hierapolis 51
+Φλαούϊος Ζεῦξις ἐργαστὴς πλεύσας ὑπὲρ Μαλέαν εἰς Ἰταλίαν πλόας ἑβδομήκοντα δύο
+"Flavius Zeuxis, trader, who sailed past Malea to Italy seventy-two times"
+status: verified this session
+
+[P03] Diodorus Siculus, Bibliotheca 1.4.4
+διὰ τὴν ἐπιμιξίαν τοῖς ἐν τῇ νήσῳ πολλὴν ἐμπειρίαν τῆς Ῥωμαίων διαλέκτου περιπεποιμένοι
+"having gained, through dealings with those on the island, much experience of the Romans' language"
+status: verified this session
+
+[P20, P21] Eusebius, HE 5.13.1
+Ῥόδων, γένος τῶν ἀπὸ Ἀσίας, μαθητευθεὶς ἐπὶ Ῥώμης, ὡς αὐτὸς ἱστορεῖ, Τατιανῷ
+"Rhodon, by birth from Asia, taught at Rome, as he himself reports, by Tatian"
+status: verified this session
+
+[P22] Irenaeus in Eusebius, HE 4.11.2
+Κέρδων δέ τις ... ἐπιδημήσας ἐν τῇ Ῥώμῃ ἐπὶ Ὑγίνου
+"A certain Cerdo ... having stayed in Rome under Hyginus"
+status: verified this session
+
+[P23] Rhodon in Eusebius, HE 5.13.5
+ὁ γὰρ γέρων Ἀπελλῆς συμμίξας ἡμῖν
+"for the old man Apelles, when he conversed with us"
+status: verified this session
+
+[P24] Irenaeus in Eusebius, HE 5.24.16
+τοῦ μακαρίου Πολυκάρπου ἐπιδημήσαντος τῇ Ῥώμῃ ἐπὶ Ἀνικήτου
+"when the blessed Polycarp stayed in Rome under Anicetus"
+status: verified this session
+
+[P25] Hegesippus in Eusebius, HE 4.22.3
+γενόμενος δὲ ἐν Ῥώμῃ
+"and when I was in Rome"
+status: verified this session
+
+[P26] Irenaeus in Eusebius, HE 4.11.1
+Οὐαλεντῖνος μὲν γὰρ ἦλθεν εἰς Ῥώμην ἐπὶ Ὑγίνου, ἤκμασεν δὲ ἐπὶ Πίου, καὶ παρέμεινεν ἕως Ἀνικήτου
+"Valentinus came to Rome under Hyginus, flourished under Pius, and remained until Anicetus"
+status: verified this session
+
+[P27] Acts 18:2
+Ἀκύλαν Ποντικὸν τῷ γένει προσφάτως ἐληλυθότα ἀπὸ τῆς Ἰταλίας
+"Aquila, a man of Pontus by birth, lately come from Italy"
+status: verified this session

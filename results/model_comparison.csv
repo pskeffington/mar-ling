@@ -1,0 +1,6 @@
+model,held_out_log_score,standard_error,difference_from_intercept_only,difference_standard_error,people_scored
+"ordinal, five predictors",-8.0399,1.4012,0.3091,0.4489,16
+hierarchical,-8.2889,1.4042,0.0600,0.3216,16
+intercept only,-8.3490,1.4401,0.0000,0.0000,16
+observation,-8.4150,1.4911,-0.0660,0.4112,16
+neutral guess,-10.1171,1.3016,-1.7681,0.8552,16

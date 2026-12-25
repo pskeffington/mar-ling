@@ -1,0 +1,17 @@
+quantity,mean,q025,median,q975
+log_ratio_colonial,0.41114,-0.33296,0.38109,1.30669
+log_ratio_occupation,0.54412,-0.23206,0.51190,1.48474
+log_ratio_wealth,0.30287,-0.04393,0.26794,0.83936
+log_ratio_travel,0.15483,-0.02689,0.13281,0.45962
+log_ratio_rome,0.61643,-0.15483,0.59337,1.51555
+log_ratio_education,0.55793,-0.07384,0.52461,1.36573
+log_ratio_joint_four_parents,2.01125,0.40042,1.98724,3.76617
+log_ratio_joint_all_six,2.01125,0.40042,1.98724,3.76617
+sum_of_four_marginals,2.12962,0.45451,2.12099,3.86782
+sum_of_six_marginals,2.58732,0.53924,2.55804,4.81582
+prevalence_L2plus,0.64234,0.38924,0.64912,0.85419
+dependence_exponent_four,0.94062,0.73980,0.94836,1.10025
+dependence_exponent_six,0.78380,0.51896,0.78396,1.04194
+pooled_dependence_four,0.94442,0.94442,0.94442,0.94442
+pooled_dependence_six,0.77735,0.77735,0.77735,0.77735
+marcion_L2plus,0.87009,0.54333,0.90799,0.99033

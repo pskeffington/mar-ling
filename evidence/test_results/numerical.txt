@@ -1,0 +1,11 @@
+test_autocorrelated_draws (tests.numerical.test_sampler.DiagnosticsTest.test_autocorrelated_draws) ... ok
+test_independent_draws (tests.numerical.test_sampler.DiagnosticsTest.test_independent_draws) ... ok
+test_separated_chains_are_flagged (tests.numerical.test_sampler.DiagnosticsTest.test_separated_chains_are_flagged) ... ok
+test_correlated_gaussian (tests.numerical.test_sampler.SamplerTest.test_correlated_gaussian) ... ok
+test_logistic_posterior_matches_grid_integration (tests.numerical.test_sampler.SamplerTest.test_logistic_posterior_matches_grid_integration) ... ok
+test_runs_are_reproducible (tests.numerical.test_sampler.SamplerTest.test_runs_are_reproducible) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 4.288s
+
+OK

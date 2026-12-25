@@ -1,0 +1,16 @@
+test,scenario,p_L0,p_L2plus,p_L2plus_q025,p_L2plus_q975,change_L2plus,mcse_L2plus
+predictor removed,x2_colonial_exposure,0.11290,0.72180,0.05433,0.99836,-0.02205,0.01125
+predictor removed,trade_shipping,0.11974,0.70653,0.03760,0.99907,-0.03731,0.01289
+predictor removed,author_teacher,0.16728,0.62308,0.03728,0.99695,-0.12076,0.00740
+predictor removed,x9_rome_residence,0.12272,0.69285,0.05761,0.99802,-0.05099,0.00534
+predictor removed,roman_service_post,0.09701,0.76780,0.07570,0.99915,0.02396,0.00699
+predictor set by hand,x2_colonial_exposure=0,0.11229,0.72375,0.05282,0.99853,-0.00998,0.00391
+predictor set by hand,x2_colonial_exposure=1,0.10864,0.74148,0.04565,0.99920,0.00775,0.00360
+predictor set by hand,trade_shipping=0,0.11367,0.72145,0.05109,0.99864,-0.01228,0.00397
+predictor set by hand,trade_shipping=1,0.10986,0.73424,0.04859,0.99904,0.00051,0.00365
+predictor set by hand,author_teacher=0,0.13898,0.66746,0.04466,0.99702,-0.06627,0.00346
+predictor set by hand,author_teacher=1,0.10991,0.73373,0.04874,0.99904,0.00000,0.00367
+predictor set by hand,x9_rome_residence=0,0.11288,0.71166,0.06614,0.99789,-0.02207,0.00325
+predictor set by hand,x9_rome_residence=1,0.10962,0.73517,0.04812,0.99906,0.00145,0.00368
+predictor set by hand,roman_service_post=0,0.10991,0.73373,0.04874,0.99904,0.00000,0.00367
+predictor set by hand,roman_service_post=1,0.08659,0.77296,0.08429,0.99916,0.03923,0.00292

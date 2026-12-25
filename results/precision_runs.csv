@@ -1,0 +1,4 @@
+run,imputations,draws,divergences,mcse_functional,mcse_none
+observation_precision,150,22500,0,0.00358,0.00157
+ordinal_precision,150,22500,0,0.00112,0.00066
+hierarchical_precision,120,18000,0,0.00165,0.00105

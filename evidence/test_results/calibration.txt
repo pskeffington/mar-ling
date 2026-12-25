@@ -1,0 +1,11 @@
+test_importance_sampling_agrees (tests.calibration.test_calibration.CalibrationTest.test_importance_sampling_agrees) ... ok
+test_interval_coverage (tests.calibration.test_calibration.CalibrationTest.test_interval_coverage) ... ok
+test_main_fits_converged (tests.calibration.test_calibration.CalibrationTest.test_main_fits_converged) ... ok
+test_predictive_checks_are_not_extreme (tests.calibration.test_calibration.CalibrationTest.test_predictive_checks_are_not_extreme) ... ok
+test_rank_uniformity_after_multiplicity_adjustment (tests.calibration.test_calibration.CalibrationTest.test_rank_uniformity_after_multiplicity_adjustment) ... ok
+test_three_models_with_enough_replicates (tests.calibration.test_calibration.CalibrationTest.test_three_models_with_enough_replicates) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.010s
+
+OK

@@ -1,0 +1,30 @@
+test_coordinates_and_dates (tests.unit.test_data.EvidenceTest.test_coordinates_and_dates) ... ok
+test_dictionary_covers_population_columns (tests.unit.test_data.EvidenceTest.test_dictionary_covers_population_columns) ... ok
+test_inscription_counts_add_up (tests.unit.test_data.EvidenceTest.test_inscription_counts_add_up) ... ok
+test_marcion_inputs_cite_registered_sources (tests.unit.test_data.EvidenceTest.test_marcion_inputs_cite_registered_sources) ... ok
+test_documented_flag_matches_informative_ranges (tests.unit.test_data.PopulationTest.test_documented_flag_matches_informative_ranges) ... ok
+test_identifiers_are_unique_and_sourced (tests.unit.test_data.PopulationTest.test_identifiers_are_unique_and_sourced) ... ok
+test_intervals_are_ordered_and_nested (tests.unit.test_data.PopulationTest.test_intervals_are_ordered_and_nested) ... ok
+test_marcion_is_not_in_his_own_comparison_group (tests.unit.test_data.PopulationTest.test_marcion_is_not_in_his_own_comparison_group) ... ok
+test_undocumented_people_are_not_coded_as_zero (tests.unit.test_data.PopulationTest.test_undocumented_people_are_not_coded_as_zero) ... ok
+test_window_flag (tests.unit.test_data.PopulationTest.test_window_flag) ... ok
+test_benchmark_products (tests.unit.test_models.AggregationTest.test_benchmark_products) ... ok
+test_posterior_formula (tests.unit.test_models.AggregationTest.test_posterior_formula) ... ok
+test_gradients_match_finite_differences (tests.unit.test_models.GradientTest.test_gradients_match_finite_differences) ... ok
+test_bounds_by_hand (tests.unit.test_models.IdentificationTest.test_bounds_by_hand) ... ok
+test_box_bounds_match_brute_force (tests.unit.test_models.IdentificationTest.test_box_bounds_match_brute_force) ... ok
+test_selection_adjustment (tests.unit.test_models.IdentificationTest.test_selection_adjustment) ... ok
+test_shapley_values_sum_to_width (tests.unit.test_models.IdentificationTest.test_shapley_values_sum_to_width) ... ok
+test_functional_share (tests.unit.test_models.LevelTest.test_functional_share) ... ok
+test_level_probabilities_sum_to_one (tests.unit.test_models.LevelTest.test_level_probabilities_sum_to_one) ... ok
+test_neutral_prior_gives_even_odds_at_functional_level (tests.unit.test_models.LevelTest.test_neutral_prior_gives_even_odds_at_functional_level) ... ok
+test_priors_are_distributions (tests.unit.test_models.LevelTest.test_priors_are_distributions) ... ok
+test_stratified_levels_stay_inside_ranges_and_match_weights (tests.unit.test_models.LevelTest.test_stratified_levels_stay_inside_ranges_and_match_weights) ... ok
+test_witness_scenarios_only_change_named_inputs (tests.unit.test_models.LevelTest.test_witness_scenarios_only_change_named_inputs) ... ok
+test_joint_ratio_matches_direct_posterior_odds (tests.unit.test_models.NetworkTest.test_joint_ratio_matches_direct_posterior_odds) ... ok
+test_wealth_and_travel_add_nothing_once_parents_are_known (tests.unit.test_models.NetworkTest.test_wealth_and_travel_add_nothing_once_parents_are_known) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.073s
+
+OK

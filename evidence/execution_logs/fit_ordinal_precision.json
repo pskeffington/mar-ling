@@ -1,0 +1,10 @@
+{
+  "seconds": 102.84515380859375,
+  "draws": 22500,
+  "batches": 10,
+  "imputations": 150,
+  "divergences": 0,
+  "max_depth_hits": 0,
+  "mcse_functional": 0.0011204029493321979,
+  "mcse_none": 0.000656250268451235
+}

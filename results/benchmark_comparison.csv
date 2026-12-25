@@ -1,0 +1,6 @@
+evidence_group,conservative,central,strong,derived_median,derived_q025,derived_q975,share_of_draws_above_central,share_of_draws_below_one
+roman_colonial_exposure,1.10000,1.40000,1.80000,1.16138,1.00000,3.83935,0.40320,0.00023
+maritime_and_commercial,1.20000,2.00000,3.00000,1.03029,0.12019,84.83997,0.29105,0.48845
+education_and_literary,1.00000,1.30000,1.60000,2.07520,0.48581,174.95557,0.70229,0.18850
+roman_residence,1.20000,2.00000,3.00000,2.02603,0.34458,385.89780,0.50406,0.25783
+combined_four,1.58400,7.28000,25.92000,9.84659,0.28748,26289.92308,0.55291,0.11825

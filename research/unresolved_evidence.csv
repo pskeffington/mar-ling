@@ -1,0 +1,13 @@
+item_id,item,why_unresolved,effect_on_models,resolution_route
+R01,Sinope as Marcion's city,"First attested about 375, and as hearsay",Drives colonial exposure,An earlier independent source
+R02,Rhodon's word for sailor,Manuscript support is open in M02 (U040),Occupation rests on Tertullian alone if the word is secondary,Schwartz's apparatus to HE 5.13.3
+R03,Cassius Dio of Nicaea,"Latin competence is likely, but no explicit ancient statement was read",Excluded from the models,Read Dio 49.36.4 and 55.3 in Greek
+R04,Strabo of Amaseia,"Remarks on Latin writers exist, not read this session",Excluded; would be the only literary Pontic comparator,Read Strabo 3.4.19
+R05,Galen of Pergamum,No explicit statement located in the search made,Excluded,Search the Galenic corpus for his comments on Latin
+R06,"Dio Chrysostom, Aelius Aristides",No search for language statements was completed,Excluded,Search both corpora
+R07,"L. Erastus of Ephesus, shipmaster",Known letter of Hadrian; text not retrieved,Excluded,I.Ephesos 1487-1488
+R08,"Irenaios, grain shipper writing from Rome",BGU I 27 not retrieved,Excluded,Papyri.info record
+R09,I.Sinope record-level texts,Only counts and scattered numbers were available,"Sinope enters as counts, not as dated texts",French 2004
+R10,Non-colonial Pontic control city,"Only a qualitative statement for Herakleia, Tios and Amastris",Ephesus used as the non-colonial control,Marek 1993 catalogue for Amastris
+R11,Period split of the Sinope counts,"A second set of figures (58 Greek, 18 Latin, 3 bilingual) was seen without its period",Not used,Barat 2016 in full
+R12,Suetonius and Dio episodes,Could be one event told twice,Tested as a duplicate,None likely

@@ -1,0 +1,9 @@
+estimand,prior,posterior,interval_q025,interval_q975,limit_lower,limit_upper,status
+No functional Latin (L0),0.29919,0.11021,0.00004,0.70178,0.00000,0.53571,not identified; value holds only under the stated model
+"Elementary comprehension, exactly (L1)",0.19284,0.15586,0.00082,0.61914,0.00000,0.78571,not identified; value holds only under the stated model
+Elementary comprehension or better (L1+),0.70081,0.88979,0.29822,0.99996,0.46429,1.00000,not identified; value holds only under the stated model
+"Commercial Latin, exactly (L2)",0.12637,0.12813,0.00334,0.41652,0.00000,0.85714,not identified; value holds only under the stated model
+Commercial Latin or better (L2+),0.50797,0.73392,0.04686,0.99904,0.21429,0.92857,not identified; value holds only under the stated model
+"Literary Latin, exactly (L3)",0.15176,0.24861,0.00772,0.67629,0.00000,0.92857,not identified; value holds only under the stated model
+Literary Latin or better (L3+),0.38159,0.60579,0.01015,0.99340,0.07143,0.92857,not identified; value holds only under the stated model
+Independent Latin composition (L4),0.22983,0.35718,0.00075,0.93548,0.00000,0.71429,not identified; value holds only under the stated model

@@ -1,0 +1,7 @@
+{
+  "draws": 1000000,
+  "network_draws": 200000,
+  "network_effective_draws": 75081.37156835734,
+  "pooled_dependence_four": 0.9444151170210062,
+  "pooled_dependence_six": 0.7773463139221602
+}

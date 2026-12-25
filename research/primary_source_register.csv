@@ -1,0 +1,21 @@
+source_id,author,work_and_locus,date_lower,date_upper,language,relation_to_marcion,dependence_note,datum,predictor_informed,verification_status
+W01,Justin,1 Apology 26.5,150,156,Greek,"contemporary, same city",independent,Pontic; still teaching at the time of writing; place not stated,origin_pontus; period_of_activity,verified_in_M01_M02
+W02,Justin,1 Apology 58.1,150,156,Greek,"contemporary, same city",same author as W01,from Pontus,origin_pontus,verified_in_M01_M02
+W03,Irenaeus,Adversus haereses 1.27.2 (Eusebius HE 4.11.2),180,185,Greek and Latin,next generation,may share a tradition with Justin,Marcion the Pontic succeeded Cerdo,origin_pontus; rome_residence,verified_in_M01_M02
+W04,Irenaeus,Adversus haereses 1.27.4,180,185,Latin,next generation,independent on access to writings,Marcion left writings from which he could be argued against,literary_activity,verified_in_M01_M02
+W05,Irenaeus,Adversus haereses 3.3.4,180,185,Greek and Latin,reports Polycarp,through Polycarp,"personal encounter with Polycarp, exchange reported in Greek",language_of_interaction,verified_in_M01_M02
+W06,Irenaeus,Adversus haereses 3.4.3,180,185,Latin,next generation,Roman chronology,followed Cerdo and flourished under Anicetus,rome_period,verified_in_M01_M02
+W07,Rhodon,Eusebius HE 5.13.3,180,192,Greek,argued with Marcion's pupil Apelles,access through Apelles possible,the sailor Marcion,maritime,verified_in_M01_M02
+W08,Rhodon,Eusebius HE 5.13.4,180,192,Greek,argued with Marcion's pupil Apelles,same author as W07,Pontic,origin_pontus,verified_in_M01_M02
+W09,Tertullian,De praescriptione haereticorum 30.1-2,198,206,Latin,had Marcion's writings,shipper may derive from Rhodon or shared report,"Pontic shipmaster; student of Stoicism; 200,000 sesterces",maritime; wealth; intellectual_formation; rome_residence,verified_in_M01_M02
+W10,Tertullian,Adversus Marcionem 1.18.4; 4.9.2; 5.1.2,207,212,Latin,had Marcion's writings,same author as W09,"shipmaster, three times; vessels of his own in 5.1.2",maritime; commercial,verified_in_M01_M02
+W11,Tertullian,Adversus Marcionem 1.19.4; 4.9.3,207,212,Latin with Greek quotation,had Marcion's writings,direct quotation,work with a Greek title; two Greek words addressed by Marcion to a colleague,language_of_composition,verified_in_M01_M02
+W12,Tertullian,Adversus Marcionem 4.4.3,207,212,Latin,claims a letter by Marcion,existence of the letter disputed by Marcionites,letter by Marcion,literary_activity,verified_in_M01_M02
+W13,Epiphanius,Panarion 42.1.3,374,377,Greek,late compiler,explicitly hearsay,"from the city of Sinope, as the common story goes",origin_sinope; colonial_exposure,verified_this_session
+W14,Strabo,Geography 12.3.11,-7,24,Greek,environment,independent,Roman colonists held part of the city and territory of Sinope,colonial_exposure,verified_this_session
+W15,Pliny and Trajan,Epistulae 10.90-91,109,113,Latin,"environment, Marcion's lifetime",independent,Sinope addressed in Latin and called a colony,colonial_exposure,verified_this_session
+W16,Pliny,Epistulae 10.75,109,113,Latin,"environment, Marcion's lifetime",independent,Roman will of a Pontic citizen,private_law_language,verified_this_session
+W17,Arrian,Periplus Ponti Euxini 6.2; 10.1; 21,130,132,Greek,"environment, Marcion's lifetime",independent,Latin reports to the emperor; Latin and Greek dedications at Leuke,maritime_environment,verified_this_session
+W18,Gaius,Institutiones 3.93; 2.281,155,165,Latin,"environment, Marcion's lifetime",independent,Greek contract wording valid; Greek legacies invalid,commercial_language_requirement,verified_this_session
+W19,TPSulp,Tablets 51 and 78,37,38,Latin and Greek,"environment, two generations earlier",independent,A Carian ship's master wrote in Greek at Puteoli; a grain dealer wrote in Latin,maritime_environment,verified_this_session
+W20,Suetonius; Cassius Dio,Divus Claudius 16.2; 60.17.4,41,54,Latin and Greek,environment,may concern one policy of Claudius,Roman citizens from the East without Latin,comparison_limit,verified_this_session

@@ -1,0 +1,76 @@
+{
+  "unit": {
+    "run": 25,
+    "passed": [
+      "tests.unit.test_data.EvidenceTest.test_coordinates_and_dates",
+      "tests.unit.test_data.EvidenceTest.test_dictionary_covers_population_columns",
+      "tests.unit.test_data.EvidenceTest.test_inscription_counts_add_up",
+      "tests.unit.test_data.EvidenceTest.test_marcion_inputs_cite_registered_sources",
+      "tests.unit.test_data.PopulationTest.test_documented_flag_matches_informative_ranges",
+      "tests.unit.test_data.PopulationTest.test_identifiers_are_unique_and_sourced",
+      "tests.unit.test_data.PopulationTest.test_intervals_are_ordered_and_nested",
+      "tests.unit.test_data.PopulationTest.test_marcion_is_not_in_his_own_comparison_group",
+      "tests.unit.test_data.PopulationTest.test_undocumented_people_are_not_coded_as_zero",
+      "tests.unit.test_data.PopulationTest.test_window_flag",
+      "tests.unit.test_models.AggregationTest.test_benchmark_products",
+      "tests.unit.test_models.AggregationTest.test_posterior_formula",
+      "tests.unit.test_models.GradientTest.test_gradients_match_finite_differences",
+      "tests.unit.test_models.IdentificationTest.test_bounds_by_hand",
+      "tests.unit.test_models.IdentificationTest.test_box_bounds_match_brute_force",
+      "tests.unit.test_models.IdentificationTest.test_selection_adjustment",
+      "tests.unit.test_models.IdentificationTest.test_shapley_values_sum_to_width",
+      "tests.unit.test_models.LevelTest.test_functional_share",
+      "tests.unit.test_models.LevelTest.test_level_probabilities_sum_to_one",
+      "tests.unit.test_models.LevelTest.test_neutral_prior_gives_even_odds_at_functional_level",
+      "tests.unit.test_models.LevelTest.test_priors_are_distributions",
+      "tests.unit.test_models.LevelTest.test_stratified_levels_stay_inside_ranges_and_match_weights",
+      "tests.unit.test_models.LevelTest.test_witness_scenarios_only_change_named_inputs",
+      "tests.unit.test_models.NetworkTest.test_joint_ratio_matches_direct_posterior_odds",
+      "tests.unit.test_models.NetworkTest.test_wealth_and_travel_add_nothing_once_parents_are_known"
+    ],
+    "seconds": 0.08,
+    "failures": [],
+    "errors": []
+  },
+  "numerical": {
+    "run": 6,
+    "passed": [
+      "tests.numerical.test_sampler.DiagnosticsTest.test_autocorrelated_draws",
+      "tests.numerical.test_sampler.DiagnosticsTest.test_independent_draws",
+      "tests.numerical.test_sampler.DiagnosticsTest.test_separated_chains_are_flagged",
+      "tests.numerical.test_sampler.SamplerTest.test_correlated_gaussian",
+      "tests.numerical.test_sampler.SamplerTest.test_logistic_posterior_matches_grid_integration",
+      "tests.numerical.test_sampler.SamplerTest.test_runs_are_reproducible"
+    ],
+    "seconds": 4.29,
+    "failures": [],
+    "errors": []
+  },
+  "calibration": {
+    "run": 6,
+    "passed": [
+      "tests.calibration.test_calibration.CalibrationTest.test_importance_sampling_agrees",
+      "tests.calibration.test_calibration.CalibrationTest.test_interval_coverage",
+      "tests.calibration.test_calibration.CalibrationTest.test_main_fits_converged",
+      "tests.calibration.test_calibration.CalibrationTest.test_predictive_checks_are_not_extreme",
+      "tests.calibration.test_calibration.CalibrationTest.test_rank_uniformity_after_multiplicity_adjustment",
+      "tests.calibration.test_calibration.CalibrationTest.test_three_models_with_enough_replicates"
+    ],
+    "seconds": 0.01,
+    "failures": [],
+    "errors": []
+  },
+  "sensitivity": {
+    "run": 5,
+    "passed": [
+      "tests.sensitivity.test_sensitivity.SensitivityTest.test_benchmark_grid_is_complete",
+      "tests.sensitivity.test_sensitivity.SensitivityTest.test_documentation_bias_moves_estimates_in_one_direction",
+      "tests.sensitivity.test_sensitivity.SensitivityTest.test_only_the_flagged_scenario_diverged",
+      "tests.sensitivity.test_sensitivity.SensitivityTest.test_primary_estimate_lies_inside_comparison_group_limits",
+      "tests.sensitivity.test_sensitivity.SensitivityTest.test_probabilities_are_valid_and_nested"
+    ],
+    "seconds": 0.01,
+    "failures": [],
+    "errors": []
+  }
+}

@@ -1,0 +1,5 @@
+step,p_L2plus_mean,p_L2plus_q025,p_L2plus_median,p_L2plus_q975,change
+starting assumption,0.49858,0.12268,0.49735,0.87792,0.00000
+add the comparison group,0.63363,0.39132,0.63959,0.84744,0.13505
+add Marcion's circumstances,0.76058,0.27558,0.81416,0.98516,0.12695
+allow for uneven records and silence,0.73392,0.04686,0.87982,0.99904,-0.02666

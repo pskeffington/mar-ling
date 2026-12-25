@@ -1,0 +1,71 @@
+TESTIMONIA LATINA
+
+[W03] Irenaeus, Adversus haereses 1.27.2
+Marcion Ponticus
+"Marcion the Pontic"
+status: verified in M01
+
+[W06] Irenaeus, Adversus haereses 3.4.3
+Marcion autem illi succedens invaluit sub Aniceto
+"Marcion, following him, grew strong under Anicetus"
+status: verified in M02
+
+[W09] Tertullian, De praescriptione haereticorum 30.1-2
+Marcion, ponticus nauclerus, Stoicae studiosus ... cum ducentis sestertiis
+"Marcion, a shipmaster of Pontus, a student of Stoicism ... with two hundred thousand sesterces"
+status: verified in M01
+
+[W10] Tertullian, Adversus Marcionem 1.18.4
+Nos Marcionem nauclerum novimus, non regem nec imperatorem
+"We know Marcion as a shipmaster, not as a king or emperor"
+status: verified in M01
+
+[W11] Tertullian, Adversus Marcionem 1.19.4
+Antitheses Marcionis, id est contrariae oppositiones
+"Marcion's Antitheses, that is, contrary oppositions"
+status: verified in M01
+
+[W15] Pliny, Epistulae 10.90
+Sinopenses, domine, aqua deficiuntur
+"The people of Sinope, sir, are short of water"
+status: verified this session
+
+[W15] Trajan in Pliny, Epistulae 10.91
+aqua perducenda sit in coloniam Sinopensem
+"water should be brought to the colony of Sinope"
+status: verified this session
+
+[W16] Pliny, Epistulae 10.75
+Iulius, domine, Largus ex Ponto ... Rogavit enim testamento
+"Iulius Largus, sir, from Pontus ... for he asked in his will"
+status: verified this session
+
+[W18] Gaius, Institutiones 3.93
+etiam hae tamen inter ciues Romanos ualent, si modo Graeci sermonis intellectum habeant
+"these too are valid between Roman citizens, provided they understand Greek"
+status: verified this session
+
+[W18] Gaius, Institutiones 2.281
+Item legata Graece scripta non valent; fideicommissa vero valent
+"Likewise legacies written in Greek are not valid, but trusts are"
+status: verified this session
+
+[W19] TPSulp 51, autograph of C. Novius Eunus
+C(aius) Novius Eunus scripssi me accepisse {ab} mutua ab Euno Ti(beri) Cessaris Augusti luberto Primiano apssente
+"I, Gaius Novius Eunus, wrote that I received on loan from Euenus Primianus, freedman of Tiberius Caesar Augustus, in his absence"
+status: verified this session; spelling as in the edition
+
+[W20] Suetonius, Divus Claudius 16.2
+Splendidum virum Graeciaeque provinciae principem, verum Latini sermonis ignarum
+"a distinguished man, a leader of the province of Greece, but ignorant of Latin"
+status: verified this session
+
+[P15] IG XIV 2532
+Diis Manibus Thaemi Iuliani Sati fil(ii) Syri ... negotiatori Luguduni et prov(incia)
+"To the departed spirit of Thaemus Iulianus, son of Satus, a Syrian ... trader at Lugdunum and in the province"
+status: verified this session
+
+[P17] EDH HD044000
+Haeranes Bonne Rabbeli f(ilius) Palmyrenus phyles Mithenon sibi et suis fecit
+"Haeranes, son of Bonne, son of Rabbel, of Palmyra, of the tribe of the Mithenoi, made this for himself and his family"
+status: verified this session

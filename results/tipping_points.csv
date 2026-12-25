@@ -1,0 +1,34 @@
+target,basis,current,threshold,required,met_now,odds_factor_per_level,grid_low,grid_high
+P(L=0)>0.5,multiplier on primary-model odds,0.11021,0.50000,8.07325,False,,,
+P(L>=2)>0.9,multiplier on primary-model odds,0.73392,0.90000,3.26287,False,,,
+P(L>=3)>0.5,multiplier on primary-model odds,0.60579,0.50000,0.65074,True,,,
+P(L>=2)>0.9,combined ratio needed from prior 0.1,0.10000,0.90000,81.00000,False,,,
+P(L=0)>0.5,combined ratio for L0 needed from prior 0.1,0.10000,0.50000,9.00000,False,,,
+P(L>=2)>0.9,combined ratio needed from prior 0.25,0.25000,0.90000,27.00000,False,,,
+P(L=0)>0.5,combined ratio for L0 needed from prior 0.25,0.25000,0.50000,3.00000,False,,,
+P(L>=2)>0.9,combined ratio needed from prior 0.5,0.50000,0.90000,9.00000,False,,,
+P(L=0)>0.5,combined ratio for L0 needed from prior 0.5,0.50000,0.50000,1.00000,False,,,
+P(L>=2)>0.9,combined ratio needed from prior 0.75,0.75000,0.90000,3.00000,False,,,
+P(L=0)>0.5,combined ratio for L0 needed from prior 0.75,0.75000,0.50000,0.33333,False,,,
+P(L>=2)>0.9,"benchmark conservative, dependence 0.25: prior needed",,0.90000,0.88916,False,,,
+P(L>=2)>0.9,"benchmark conservative, dependence 0.5: prior needed",,0.90000,0.87732,False,,,
+P(L>=2)>0.9,"benchmark conservative, dependence 0.75: prior needed",,0.90000,0.86439,False,,,
+P(L>=2)>0.9,"benchmark conservative, dependence 1.0: prior needed",,0.90000,0.85034,False,,,
+P(L>=2)>0.9,"benchmark central, dependence 0.25: prior needed",,0.90000,0.84566,False,,,
+P(L>=2)>0.9,"benchmark central, dependence 0.5: prior needed",,0.90000,0.76935,False,,,
+P(L>=2)>0.9,"benchmark central, dependence 0.75: prior needed",,0.90000,0.67004,False,,,
+P(L>=2)>0.9,"benchmark central, dependence 1.0: prior needed",,0.90000,0.55283,False,,,
+P(L>=2)>0.9,"benchmark strong, dependence 0.25: prior needed",,0.90000,0.79955,False,,,
+P(L>=2)>0.9,"benchmark strong, dependence 0.5: prior needed",,0.90000,0.63870,False,,,
+P(L>=2)>0.9,"benchmark strong, dependence 0.75: prior needed",,0.90000,0.43929,False,,,
+P(L>=2)>0.9,"benchmark strong, dependence 1.0: prior needed",,0.90000,0.25773,False,,,
+P(L>=2)=0.5 in comparison group,how much likelier documentation must be for proficient people,1.00000,0.50000,3.00000,False,,,
+P(L>=2)=0.9 in comparison group,how much likelier documentation must be for proficient people,1.00000,0.90000,0.33333,False,,,
+P(L=0)>0.5,"documentation slope at the crossing, all 28 people",,0.50000,1.70951,False,5.52627,-1.00000,2.00000
+P(L>=2)>0.9,"documentation slope at the crossing, all 28 people",,0.90000,-0.44593,False,0.64023,-1.00000,2.00000
+P(L>=2)<0.5,"documentation slope at the crossing, all 28 people",,0.50000,0.56291,False,1.75577,-1.00000,2.00000
+P(L>=3)>0.5,"documentation slope at the crossing, all 28 people",,0.50000,0.18641,False,1.20491,-1.00000,2.00000
+P(L=0)>0.5,"documentation slope at the crossing, AD 50-200 only",,0.50000,,False,,0.00000,1.00000
+P(L>=2)>0.9,"documentation slope at the crossing, AD 50-200 only",,0.90000,,False,,0.00000,1.00000
+P(L>=2)<0.5,"documentation slope at the crossing, AD 50-200 only",,0.50000,0.37124,False,1.44952,0.00000,1.00000
+P(L>=3)>0.5,"documentation slope at the crossing, AD 50-200 only",,0.50000,,False,,0.00000,1.00000

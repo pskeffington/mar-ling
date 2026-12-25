@@ -1,0 +1,65 @@
+model,person_id,log_score,neutral_baseline
+hierarchical,P01,-0.99054,-1.09861
+hierarchical,P02,-0.85816,-1.09861
+hierarchical,P03,-0.41847,-0.69315
+hierarchical,P04,-0.33053,-0.69315
+hierarchical,P05,-0.39888,-0.53900
+hierarchical,P06,-0.33817,-0.53900
+hierarchical,P07,-0.38526,-0.53900
+hierarchical,P09,-1.13516,-0.69315
+hierarchical,P10,-0.93159,-0.69315
+hierarchical,P11,-0.89292,-1.09861
+hierarchical,P12,-0.17384,-0.18232
+hierarchical,P13,-0.79049,-1.09861
+hierarchical,P14,-0.11876,-0.28768
+hierarchical,P15,-0.15357,-0.28768
+hierarchical,P16,-0.14804,-0.28768
+hierarchical,P17,-0.22456,-0.28768
+intercept only,P01,-0.93393,-1.09861
+intercept only,P02,-0.95201,-1.09861
+intercept only,P03,-0.49053,-0.69315
+intercept only,P04,-0.48848,-0.69315
+intercept only,P05,-0.33142,-0.53900
+intercept only,P06,-0.34731,-0.53900
+intercept only,P07,-0.34203,-0.53900
+intercept only,P09,-1.10900,-0.69315
+intercept only,P10,-1.07967,-0.69315
+intercept only,P11,-0.76013,-1.09861
+intercept only,P12,-0.19374,-0.18232
+intercept only,P13,-0.78240,-1.09861
+intercept only,P14,-0.13389,-0.28768
+intercept only,P15,-0.13253,-0.28768
+intercept only,P16,-0.12987,-0.28768
+intercept only,P17,-0.14203,-0.28768
+observation,P01,-0.89754,-1.09861
+observation,P02,-0.84485,-1.09861
+observation,P03,-0.35320,-0.69315
+observation,P04,-0.30306,-0.69315
+observation,P05,-0.39031,-0.53900
+observation,P06,-0.35392,-0.53900
+observation,P07,-0.42310,-0.53900
+observation,P09,-1.30846,-0.69315
+observation,P10,-0.96472,-0.69315
+observation,P11,-0.86871,-1.09861
+observation,P12,-0.15382,-0.18232
+observation,P13,-0.88469,-1.09861
+observation,P14,-0.14774,-0.28768
+observation,P15,-0.14615,-0.28768
+observation,P16,-0.17330,-0.28768
+observation,P17,-0.20142,-0.28768
+"ordinal, five predictors",P01,-0.85456,-1.09861
+"ordinal, five predictors",P02,-0.73198,-1.09861
+"ordinal, five predictors",P03,-0.35331,-0.69315
+"ordinal, five predictors",P04,-0.27287,-0.69315
+"ordinal, five predictors",P05,-0.40230,-0.53900
+"ordinal, five predictors",P06,-0.35411,-0.53900
+"ordinal, five predictors",P07,-0.40033,-0.53900
+"ordinal, five predictors",P09,-1.23597,-0.69315
+"ordinal, five predictors",P10,-0.92038,-0.69315
+"ordinal, five predictors",P11,-0.88790,-1.09861
+"ordinal, five predictors",P12,-0.15098,-0.18232
+"ordinal, five predictors",P13,-0.81987,-1.09861
+"ordinal, five predictors",P14,-0.13042,-0.28768
+"ordinal, five predictors",P15,-0.16054,-0.28768
+"ordinal, five predictors",P16,-0.16394,-0.28768
+"ordinal, five predictors",P17,-0.20044,-0.28768

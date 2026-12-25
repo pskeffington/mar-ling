@@ -1,0 +1,10 @@
+test_benchmark_grid_is_complete (tests.sensitivity.test_sensitivity.SensitivityTest.test_benchmark_grid_is_complete) ... ok
+test_documentation_bias_moves_estimates_in_one_direction (tests.sensitivity.test_sensitivity.SensitivityTest.test_documentation_bias_moves_estimates_in_one_direction) ... ok
+test_only_the_flagged_scenario_diverged (tests.sensitivity.test_sensitivity.SensitivityTest.test_only_the_flagged_scenario_diverged) ... ok
+test_primary_estimate_lies_inside_comparison_group_limits (tests.sensitivity.test_sensitivity.SensitivityTest.test_primary_estimate_lies_inside_comparison_group_limits) ... ok
+test_probabilities_are_valid_and_nested (tests.sensitivity.test_sensitivity.SensitivityTest.test_probabilities_are_valid_and_nested) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.013s
+
+OK

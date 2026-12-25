@@ -1,0 +1,164 @@
+{
+  "assumptions": [
+    {
+      "id": "A01",
+      "statement": "Before the comparison data, a person has even odds of being at L2 or above.",
+      "used_in": [
+        "B",
+        "C",
+        "E"
+      ],
+      "kind": "prior",
+      "tested_by": "prior on levels",
+      "range_tested": "P(L=0) from 0.10 to 0.80"
+    },
+    {
+      "id": "A02",
+      "statement": "Marcion resembles the comparison group once five circumstances are allowed for.",
+      "used_in": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "kind": "exchangeability",
+      "tested_by": "comparison group; dates",
+      "range_tested": "AD 50-200 only; without office-holders"
+    },
+    {
+      "id": "A03",
+      "statement": "Latin skill changes the odds that evidence survives by a constant factor per level.",
+      "used_in": [
+        "E"
+      ],
+      "kind": "functional form",
+      "tested_by": "preservation bias",
+      "range_tested": "factor 0.37 to 7.4 per level"
+    },
+    {
+      "id": "A04",
+      "statement": "Within a range of possible levels, the levels keep their prior proportions.",
+      "used_in": [
+        "A",
+        "C",
+        "E"
+      ],
+      "kind": "coding",
+      "tested_by": "interval likelihood; strict and liberal coding",
+      "range_tested": "three codings, two treatments"
+    },
+    {
+      "id": "A05",
+      "statement": "The probability that Marcion came from Sinope is Beta(4, 2), mean 0.67.",
+      "used_in": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "kind": "judgement",
+      "tested_by": "geographic",
+      "range_tested": "0 to 1"
+    },
+    {
+      "id": "A06",
+      "statement": "Someone from Sinope was exposed to the Roman colony with probability Beta(8, 2), mean 0.80.",
+      "used_in": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "kind": "judgement informed by Strabo and Pliny",
+      "tested_by": "predictor set by hand",
+      "range_tested": "0 and 1"
+    },
+    {
+      "id": "A07",
+      "statement": "Marcion worked in shipping with probability Beta(19, 1), mean 0.95.",
+      "used_in": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "kind": "judgement informed by Rhodon and Tertullian",
+      "tested_by": "witness exclusion; occupational",
+      "range_tested": "0 and 1"
+    },
+    {
+      "id": "A08",
+      "statement": "Marcion lived in Rome long enough to matter with probability Beta(38, 2), mean 0.95.",
+      "used_in": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "kind": "judgement informed by Irenaeus and Tertullian",
+      "tested_by": "witness exclusion; chronological",
+      "range_tested": "2 to 22 years"
+    },
+    {
+      "id": "A09",
+      "statement": "Marcion held no Roman post.",
+      "used_in": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "kind": "silence of the sources",
+      "tested_by": "predictor set by hand",
+      "range_tested": "0 and 1"
+    },
+    {
+      "id": "A10",
+      "statement": "Silence about Latin has a likelihood ratio between 0.5 and 1.1.",
+      "used_in": [
+        "A",
+        "F"
+      ],
+      "kind": "judgement",
+      "tested_by": "bound width contributions",
+      "range_tested": "0.5 to 1.1"
+    },
+    {
+      "id": "A11",
+      "statement": "Latin on private inscriptions carries over to the skill of residents with an unknown exponent between 0 and 1.",
+      "used_in": [
+        "A"
+      ],
+      "kind": "judgement",
+      "tested_by": "none beyond the uniform draw",
+      "range_tested": "0 to 1"
+    },
+    {
+      "id": "A12",
+      "statement": "In the network, each exposure is expected to raise the chance of Latin (effects centred on 0.5).",
+      "used_in": [
+        "D"
+      ],
+      "kind": "prior",
+      "tested_by": "comparison with models centred on 0",
+      "range_tested": "standard deviation 0.6"
+    },
+    {
+      "id": "A13",
+      "statement": "A shipper who is also an author behaves as the sum of the two effects.",
+      "used_in": [
+        "B",
+        "C",
+        "E"
+      ],
+      "kind": "extrapolation",
+      "tested_by": "occupational",
+      "range_tested": "each role alone, both, neither"
+    }
+  ]
+}

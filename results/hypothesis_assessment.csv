@@ -1,0 +1,7 @@
+hypothesis,primary_probability,lowest_model,highest_model,interval_q025,interval_q975,comparison_group_lower,comparison_group_upper,odds_multiplier_to_reach_half,lowest_scenario,lowest_scenario_name,highest_scenario,highest_scenario_name,compatibility
+H01 Greek only,0.11021,0.04339,0.11021,0.00004,0.70178,0.00000,0.53571,8.07359,0.00464,documentation slope -1.0,0.55091,documentation slope 2.0,Compatible. His quoted words are Greek and no source mentions Latin; Greek contracts were valid and a shipmaster could transact in Greek at Puteoli.
+H02 elementary Latin,0.15586,0.11412,0.19787,0.00082,0.61914,0.00000,0.78571,5.41601,,,,,Compatible. Matches what is documented for Justin and Lucian at the low end.
+H03 commercial Latin,0.12813,0.08754,0.18893,0.00334,0.41652,0.00000,0.85714,6.80457,,,,,Compatible. Matches C. Novius Eunus and the fleet soldier Terentianus; no source states it of Marcion.
+H04 substantial bilingual skill,0.60579,0.51587,0.73790,0.01015,0.99340,0.07143,0.92857,0.65074,0.01919,documentation slope 2.0,0.89425,documentation slope -1.0,Compatible but unsupported. The documented cases are authors and office-holders.
+H05 literary composition,0.35718,0.14760,0.35718,0.00075,0.93548,0.00000,0.71429,1.79971,0.00213,documentation slope 2.0,0.62873,documentation slope -1.0,Compatible only in the sense that nothing excludes it. No Latin work by Marcion is attested.
+H06 bilingual associates,,,,,,,,,,,,,"Compatible with every level. No source names an interpreter or translator, so no probability is given."

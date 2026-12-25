@@ -1,0 +1,14 @@
+claim_id,claim,source_ids,evidence_grade,model_input,input_value,input_kind
+K01,Marcion came from Pontus,W01;W02;W03;W08;W09,independent contemporary testimony,region,Pontus,observed
+K02,Marcion came from Sinope,W13,single late hearsay,origin_sinope,"Beta(4,2)",assumption
+K03,Sinope contained a Roman colony in his lifetime,W14;W15,contemporary documents,colonial_exposure_given_sinope,"Beta(8,2)",assumption informed by documents
+K04,Marcion worked in shipping,W07;W09;W10,"two authors, possibly dependent",trade_shipping,"Beta(19,1)",assumption informed by testimony
+K05,Marcion had substantial money,W09,single hostile witness,wealth,"Beta(6,3)",assumption informed by testimony
+K06,Marcion studied Stoicism,W09,"single hostile witness, polemical",intellectual_formation,"Beta(3,3)",assumption
+K07,Marcion wrote books,W04;W11;W12,independent testimony and quotation,literary_activity,1,observed
+K08,Marcion wrote in Greek,W11,direct quotation,language_of_composition,Greek,observed
+K09,Marcion lived in Rome,W03;W06;W09,independent testimony,rome_residence,"Beta(38,2)",assumption informed by testimony
+K10,Marcion held no attested Roman post,W01-W12,silence,roman_service_post,0,observed absence
+K11,No ancient source describes Marcion's Latin,W01-W13,silence,documented,0,observed absence
+K12,Greek wording was valid in Roman contracts,W18,contemporary jurist,none,,context
+K13,A shipmaster could transact at Puteoli in Greek,W19,contemporary document,P12,,context
